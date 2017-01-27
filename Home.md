@@ -58,3 +58,21 @@ sikuli installtion steps:
 sudo apt-get update
 sudo apt-get install sikuli-ide -y
 sudo ln /dev/null /dev/raw1394
+
+eclipse maven installation steps :+1: 
+http://stackoverflow.com/questions/8620127/maven-in-eclipse-step-by-step-installation
+
+ accepted
+	
+
+(Edit 2016-10-12: Many Eclipse downloads from https://eclipse.org/downloads/eclipse-packages/ have M2Eclipse included already. As of Neon both the Java and the Java EE packages do - look for "Maven support")
+
+Maven Eclipse plugin installation step by step:
+
+    Open Eclipse IDE
+    Click Help -> Install New Software...
+    Click Add button at top right corner
+
+    At pop up: fill up Name as "M2Eclipse" and Location as "http://download.eclipse.org/technology/m2e/releases" or http://download.eclipse.org/technology/m2e/milestones/1.0
+
+    Now click OK
